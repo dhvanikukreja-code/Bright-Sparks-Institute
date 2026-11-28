@@ -1,0 +1,677 @@
+
+/* =========================================
+   BRIGHT SPARKS INSTITUTE
+   WEBSITE STYLESHEET
+========================================= */
+
+
+/* 1. COLOUR PALETTE */
+
+:root {
+    --navy: #14254B;
+    --gold: #F4C542;
+    --paper: #FAF8F2;
+    --blue: #E8EEF7;
+    --ink: #14254B;
+}
+
+
+/* 2. GLOBAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+a,
+input,
+select,
+summary {
+    outline-offset: 5px;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--paper);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 6%;
+    border-bottom: 1px solid #14254b18;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 850;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+
+.brand small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    margin-top: 5px;
+}
+
+.mark {
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 12px;
+    padding: 8px 13px;
+    font-size: 27px;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.menu {
+    display: none;
+}
+
+
+/* 4. BUTTONS */
+
+.btn,
+.outline {
+    display: inline-block;
+    text-decoration: none;
+    border: 0;
+    border-radius: 7px;
+    padding: 13px 20px;
+    font-weight: 750;
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn:hover {
+    background: #FFDA6B;
+}
+
+.small {
+    padding: 9px 15px;
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid #ffffff80;
+    color: white;
+}
+
+
+/* 5. HERO SECTION */
+
+.hero {
+    background: var(--navy);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    padding: 65px 6%;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5.7vw, 84px);
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+    margin: 20px 0;
+}
+
+.hero em {
+    color: var(--gold);
+    font-style: normal;
+}
+
+.hero p {
+    max-width: 500px;
+    color: var(--blue);
+    font-size: 18px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow,
+.results .eyebrow,
+.admission .eyebrow {
+    color: var(--gold);
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.hero-photo {
+    position: relative;
+}
+
+.hero-photo img {
+    width: 100%;
+    display: block;
+    border-radius: 110px 12px 12px 12px;
+    aspect-ratio: 1.15;
+    object-fit: cover;
+}
+
+.hero-photo span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* 6. HIGHLIGHTS STRIP */
+
+.strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--gold);
+    padding: 20px 6%;
+    gap: 15px;
+}
+
+.strip div {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #14254b33;
+}
+
+.strip div:last-child {
+    border: 0;
+}
+
+.strip b {
+    font-size: 23px;
+}
+
+.strip span {
+    font-size: 13px;
+}
+
+
+/* 7. COMMON SECTION STYLING */
+
+.section {
+    padding: 70px 6%;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.section h2 {
+    font-size: clamp(32px, 4vw, 56px);
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+    margin: 12px 0 20px;
+}
+
+.section p {
+    max-width: 65ch;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 7%;
+}
+
+.tinted {
+    background: var(--blue);
+}
+
+.textlink {
+    font-weight: 750;
+    text-underline-offset: 5px;
+}
+
+
+/* 8. ABOUT THE TEACHER */
+
+.portrait img {
+    width: 100%;
+    height: 430px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 20px;
+}
+
+
+/* 9. COURSE CARDS */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.course {
+    background: var(--paper);
+    border-radius: 12px;
+    padding: 22px;
+    border-top: 5px solid var(--gold);
+}
+
+.course strong {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.course h3 {
+    margin: 12px 0 0;
+}
+
+.course button {
+    background: var(--navy);
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px;
+    width: 100%;
+    font-size: 14px;
+}
+
+.note,
+small {
+    font-size: 13px;
+}
+
+
+/* 10. TEACHING METHODOLOGY */
+
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.method-grid img {
+    width: 100%;
+    aspect-ratio: 1.5;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.method-grid h3 {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+
+/* 11. ACADEMIC ACHIEVEMENTS */
+
+.results,
+.admission {
+    background: var(--navy);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.results img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.score {
+    font-size: 76px;
+    font-weight: 850;
+    line-height: 1;
+    color: var(--gold);
+}
+
+.score span {
+    font-size: 30px;
+}
+
+
+/* 12. TESTIMONIAL CAROUSEL */
+
+.review-window {
+    background: white;
+    border: 1px solid #14254b20;
+    border-radius: 15px;
+    padding: 35px;
+    min-height: 220px;
+    margin-top: 25px;
+}
+
+.stars {
+    color: #946B00;
+    letter-spacing: 4px;
+    font-size: 23px;
+}
+
+blockquote {
+    font-size: clamp(22px, 3vw, 35px);
+    line-height: 1.35;
+    margin: 15px 0;
+    font-weight: 650;
+}
+
+.review-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.review-controls button {
+    border: 1px solid var(--navy);
+    background: transparent;
+    color: var(--navy);
+    border-radius: 6px;
+    padding: 8px 15px;
+}
+
+
+/* 13. STUDENT LIFE AND GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.gallery button {
+    border: 0;
+    padding: 0;
+    background: white;
+    color: var(--navy);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 1.5;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery span {
+    display: block;
+    padding: 10px 14px;
+    font-weight: 650;
+}
+
+
+/* 14. ADMISSION AND DEMO CLASS FORM */
+
+form {
+    display: grid;
+    gap: 9px;
+    background: var(--paper);
+    color: var(--navy);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+form label {
+    font-weight: 650;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #AAB5C8;
+    border-radius: 6px;
+    background: white;
+    color: var(--navy);
+}
+
+form button {
+    margin-top: 10px;
+}
+
+
+/* 15. FREQUENTLY ASKED QUESTIONS */
+
+details {
+    border-bottom: 1px solid #14254b30;
+    padding: 15px 0;
+}
+
+summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* 16. GOOGLE MAPS */
+
+iframe {
+    width: 100%;
+    height: 340px;
+    border: 0;
+    border-radius: 12px;
+}
+
+
+/* 17. FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 6% 85px;
+    background: var(--navy);
+    color: white;
+    font-size: 14px;
+}
+
+
+/* 18. FLOATING WHATSAPP BUTTON */
+
+.floating {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    background: #146B45;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-weight: 750;
+    z-index: 6;
+    box-shadow: 0 4px 15px #0003;
+}
+
+
+/* 19. IMAGE GALLERY LIGHTBOX */
+
+dialog {
+    max-width: 90vw;
+    max-height: 90vh;
+    border: 0;
+    border-radius: 12px;
+    background: var(--navy);
+    color: white;
+    padding: 15px;
+}
+
+dialog::backdrop {
+    background: #000b;
+}
+
+dialog img {
+    max-width: 80vw;
+    max-height: 70vh;
+    display: block;
+}
+
+dialog button {
+    float: right;
+    background: var(--gold);
+    border: 0;
+    border-radius: 5px;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+
+/* 20. TABLET AND MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--paper);
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .menu {
+        display: block;
+        background: transparent;
+        border: 1px solid var(--navy);
+        border-radius: 6px;
+        padding: 8px;
+    }
+
+    .hero,
+    .split,
+    .results,
+    .admission {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid,
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 40px 6%;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .portrait img {
+        height: 350px;
+    }
+
+    .strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .strip div:nth-child(2) {
+        border: 0;
+    }
+
+    .method-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    .hero-photo img {
+        aspect-ratio: 1.4;
+    }
+
+}
+
+
+/* 21. SMALL MOBILE SCREENS */
+
+@media (max-width: 420px) {
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-photo span {
+        font-size: 11px;
+    }
+
+}
+
+
+/* 22. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
